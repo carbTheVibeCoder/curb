@@ -1,0 +1,14 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="black"/>
+  <g transform="translate(200, 200)">
+    <!-- Main Diamond Shape -->
+    <path d="M0 -120 L120 0 L0 120 L-120 0 Z" fill="none" stroke="white" stroke-width="8"/>
+    
+    <!-- Inner Urban Lines matching streetwear aesthetic -->
+    <path d="M-60 -60 L60 60" stroke="white" stroke-width="6"/>
+    <path d="M60 -60 L-60 60" stroke="white" stroke-width="6"/>
+    
+    <!-- Bottom Text -->
+    <text x="0" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="32" fill="white" letter-spacing="4">EST. 2026</text>
+  </g>
+</svg>
